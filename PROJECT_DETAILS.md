@@ -18,6 +18,28 @@ GitHub repo:
 https://github.com/Adarsh3201/Real_Time_Sales_ETL
 ```
 
+## Run on another laptop after cloning from GitHub
+
+You need **Python 3.11 or newer** installed on the laptop.
+
+Clone the project:
+
+```powershell
+git clone https://github.com/Adarsh3201/Real_Time_Sales_ETL.git
+cd Real_Time_Sales_ETL
+```
+
+Create the virtual environment and install packages:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Note: `.venv`, `database/sales.db`, raw sales files and logs are **not** uploaded to GitHub, so you must create/install them again on the new laptop.
+
+Then use the same start commands below. For a quick test, use **Quick test mode**.
+
 ## Main parts
 
 - `src/simulator.py` - creates fake sales
